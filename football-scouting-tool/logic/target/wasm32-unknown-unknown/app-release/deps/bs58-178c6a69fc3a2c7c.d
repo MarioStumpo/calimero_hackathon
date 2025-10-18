@@ -1,0 +1,10 @@
+/Users/mariostumpo/Documents/GitHub/calimero_hack/football-scouting-tool/logic/target/wasm32-unknown-unknown/app-release/deps/bs58-178c6a69fc3a2c7c.d: /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/lib.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/alphabet.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/decode.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/encode.rs
+
+/Users/mariostumpo/Documents/GitHub/calimero_hack/football-scouting-tool/logic/target/wasm32-unknown-unknown/app-release/deps/libbs58-178c6a69fc3a2c7c.rlib: /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/lib.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/alphabet.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/decode.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/encode.rs
+
+/Users/mariostumpo/Documents/GitHub/calimero_hack/football-scouting-tool/logic/target/wasm32-unknown-unknown/app-release/deps/libbs58-178c6a69fc3a2c7c.rmeta: /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/lib.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/alphabet.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/decode.rs /Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/encode.rs
+
+/Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/lib.rs:
+/Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/alphabet.rs:
+/Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/decode.rs:
+/Users/mariostumpo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bs58-0.5.1/src/encode.rs:

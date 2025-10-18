@@ -1,0 +1,194 @@
+{
+  "schema_version": "wasm-abi/1",
+  "types": {
+    "PlayerProfile": {
+      "kind": "record",
+      "fields": [
+        {
+          "name": "id",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "name",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "age",
+          "type": {
+            "kind": "u32"
+          }
+        },
+        {
+          "name": "position",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "sub_position",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "team",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "league",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "nationality",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "height",
+          "type": {
+            "kind": "f32"
+          }
+        },
+        {
+          "name": "weight",
+          "type": {
+            "kind": "f32"
+          }
+        },
+        {
+          "name": "raw_data",
+          "type": {
+            "kind": "list",
+            "items": {
+              "kind": "string"
+            }
+          }
+        },
+        {
+          "name": "created_at",
+          "type": {
+            "kind": "u64"
+          }
+        }
+      ]
+    }
+  },
+  "methods": [
+    {
+      "name": "init",
+      "params": [],
+      "returns": {
+        "kind": "unit"
+      }
+    },
+    {
+      "name": "add_player",
+      "params": [
+        {
+          "name": "profile",
+          "type": {
+            "$ref": "PlayerProfile"
+          }
+        }
+      ],
+      "returns": {
+        "kind": "string"
+      }
+    },
+    {
+      "name": "get_player",
+      "params": [
+        {
+          "name": "player_id",
+          "type": {
+            "kind": "string"
+          }
+        }
+      ],
+      "returns": {
+        "$ref": "PlayerProfile"
+      }
+    },
+    {
+      "name": "get_all_players",
+      "params": [],
+      "returns": {
+        "kind": "list",
+        "items": {
+          "$ref": "PlayerProfile"
+        }
+      }
+    },
+    {
+      "name": "update_player",
+      "params": [
+        {
+          "name": "player_id",
+          "type": {
+            "kind": "string"
+          }
+        },
+        {
+          "name": "profile",
+          "type": {
+            "$ref": "PlayerProfile"
+          }
+        }
+      ],
+      "returns": {
+        "kind": "unit"
+      }
+    },
+    {
+      "name": "remove_player",
+      "params": [
+        {
+          "name": "player_id",
+          "type": {
+            "kind": "string"
+          }
+        }
+      ],
+      "returns": {
+        "kind": "unit"
+      }
+    },
+    {
+      "name": "search_players",
+      "params": [
+        {
+          "name": "query",
+          "type": {
+            "kind": "string"
+          }
+        }
+      ],
+      "returns": {
+        "kind": "list",
+        "items": {
+          "$ref": "PlayerProfile"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "PlayerAdded"
+    },
+    {
+      "name": "PlayerUpdated"
+    },
+    {
+      "name": "PlayerRemoved"
+    }
+  ]
+}

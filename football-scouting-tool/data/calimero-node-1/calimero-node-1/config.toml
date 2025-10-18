@@ -1,0 +1,123 @@
+[identity]
+peer_id = "12D3KooWAkFahh4eSRkZaH3reao1zjfrjE9jFbm8ToDV3GKTVrzr"
+keypair = "23jhTdEAedGjYsuKJtSBcvX4bg9XpZejxmTXYASVU2ZPKWCZiPmYzHn82bSiqo4wZ5pKpSS1qyLYdVWVxXaoh8KAmrQ8e"
+
+[swarm]
+listen = [
+    "/ip4/0.0.0.0/tcp/2428",
+    "/ip4/0.0.0.0/udp/2428/quic-v1",
+    "/ip6/::/tcp/2428",
+    "/ip6/::/udp/2428/quic-v1",
+]
+
+[server]
+listen = ["/ip4/0.0.0.0/tcp/2528"]
+
+[server.admin]
+enabled = true
+
+[server.jsonrpc]
+enabled = true
+
+[server.websocket]
+enabled = true
+
+[bootstrap]
+nodes = [
+    "/ip4/18.156.18.6/udp/4001/quic-v1/p2p/12D3KooWMgoF9xzyeKJHtRvrYwdomheRbHPELagWZwTLmXb6bCVC",
+    "/ip4/18.156.18.6/tcp/4001/p2p/12D3KooWMgoF9xzyeKJHtRvrYwdomheRbHPELagWZwTLmXb6bCVC",
+]
+
+[discovery]
+mdns = true
+advertise_address = false
+
+[discovery.rendezvous]
+namespace = "/calimero/devnet/global"
+discovery_rpm = 0.5
+registrations_limit = 3
+
+[discovery.rendezvous.discovery_interval]
+secs = 90
+nanos = 0
+
+[discovery.relay]
+registrations_limit = 3
+
+[discovery.autonat]
+confidence_threshold = 2
+
+[sync]
+timeout_ms = 120000
+interval_ms = 300000
+frequency_ms = 60000
+
+[datastore]
+path = "data"
+
+[blobstore]
+path = "blobs"
+
+[context.config.ethereum]
+signer = "relayer"
+network = "sepolia"
+contract_id = "0x83365DE41E1247511F4C5D10Fb1AFe59b96aD4dB"
+
+[context.config.icp]
+signer = "self"
+network = "local"
+contract_id = "bkyz2-fmaaa-aaaaa-qaaaq-cai"
+
+[context.config.near]
+signer = "relayer"
+network = "testnet"
+contract_id = "calimero-context-config.testnet"
+
+[context.config.starknet]
+signer = "relayer"
+network = "sepolia"
+contract_id = "0x1b991ee006e2d1e372ab96d0a957401fa200358f317b681df2948f30e17c29c"
+
+[context.config.signer.relayer]
+url = "http://3.125.79.112:63529/"
+
+[context.config.signer.self.ethereum.sepolia]
+rpc_url = "https://sepolia.drpc.org/"
+account_id = "0xb432A7E35d5fE5f9189f1e60d4d2E40BB831EA96"
+secret_key = "9d0b3453040b9d1e4f6ff56e3a9706e4d58030a033116e9923be86924f429f37"
+
+[context.config.signer.self.icp.ic]
+rpc_url = "https://ic0.app/"
+account_id = "jcsba-mbt3h-gxrge-k3abe-l4lo7-rj47e-3ixe3-62orl-d5ozb-46ztb-aae"
+public_key = "33d9cd78988ad80245f16efc53cf9368b937ed3a2b1f5d90f3d9984002"
+secret_key = "0999887e3574013caeafba8effad09c786dabdf347692a30edeb19b04299fc1e"
+
+[context.config.signer.self.icp.local]
+rpc_url = "http://127.0.0.1:4943/"
+account_id = "nfakg-zhk62-2iveo-uhvie-4sptk-4fzi7-deksy-vnpq2-ggz7c-urmtw-tae"
+public_key = "eaf6b48a91d43d504e49f3570b947c6454b156be1a31b3f1522c9da602"
+secret_key = "3f95e3b30da81afa8ed7edc66a96d4b7b6e752fb243986c3f40baadca84c98a1"
+
+[context.config.signer.self.near.mainnet]
+rpc_url = "https://rpc.mainnet.near.org/"
+account_id = "15f170d2900d5c641b57f596e0a58d053fc83c62504e280ce2bd3e239255c9d8"
+public_key = "ed25519:2Uf6PztvHZJN2NDENuuGUgWm1HuFViSga3cozi8Bo4By"
+secret_key = "ed25519:2dE6uxoEQxFyG3ofmmFQT5bn9ouQQ9LMjp5iawDUXmVKzeJcZkUxGibhimoXyTzBidbaDw6sEmudBwanjk5Ewrwy"
+
+[context.config.signer.self.near.testnet]
+rpc_url = "https://rpc.testnet.near.org/"
+account_id = "7b8768d0ce1ec9e3f42613bc7a1bdedc28a616347c69b4c086f65ca954796768"
+public_key = "ed25519:9KCuQmQ65H2xKf7UAxdfEqvBUfMtXU9rEqeNDxFbYBj5"
+secret_key = "ed25519:5XmreJCHLDM91fg5GBh8ZQAaF8QHEaZSaFLxNHuN5sY574miZrjEf3tHnXigBFhX32X9HaoMX2qdwpmtBdTSN8wR"
+
+[context.config.signer.self.starknet.mainnet]
+rpc_url = "https://cloud.argent-api.com/v1/starknet/mainnet/rpc/v0.7"
+account_id = "0x65ea722f031a3eddb14ff604d42d52024c2d8c24c52bc2a0af21fe9a3ca1612"
+public_key = "0x65ea722f031a3eddb14ff604d42d52024c2d8c24c52bc2a0af21fe9a3ca1612"
+secret_key = "0x58ba362d9e828c31b091063585ad8e66ffae1c0ae3967b4aaf5ce504bfe63db"
+
+[context.config.signer.self.starknet.sepolia]
+rpc_url = "https://free-rpc.nethermind.io/sepolia-juno/"
+account_id = "0x5ad45cb21d7ff23ab95878132360acf83c9ecd682dab815292a05469987bf6c"
+public_key = "0x5ad45cb21d7ff23ab95878132360acf83c9ecd682dab815292a05469987bf6c"
+secret_key = "0x65670cf2866801acd356ee14eb5ee3bced16bf78560b93731d74c7bb714ca58"
