@@ -9,6 +9,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 thiserror = "1.0.56"
+borsh = "1.5.7"
 calimero-sdk = { git = "https://github.com/calimero-network/core", branch = "master" }
 calimero-storage = { git = "https://github.com/calimero-network/core", branch = "master" }
 

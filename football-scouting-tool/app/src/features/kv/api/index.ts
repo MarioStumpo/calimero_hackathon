@@ -15,11 +15,28 @@ export function isOk<T>(
 }
 
 export async function createKvClient(app: CalimeroApp): Promise<AbiClient> {
-  console.log('Creating KV client');
+  console.log('=== CREATING KV CLIENT ===');
+  console.log('App:', app);
+  console.log('App type:', typeof app);
+  console.log('App methods:', Object.keys(app));
+  
+  console.log('Fetching contexts...');
   const contexts = await app.fetchContexts();
+  console.log('Contexts fetched:', contexts);
+  console.log('Contexts length:', contexts.length);
+  
   const context = contexts[0];
+  console.log('First context:', context);
+  
   if (!context) {
+    console.error('ERROR: No contexts available');
     throw new Error('No contexts available');
   }
-  return new AbiClient(app, context);
+  
+  console.log('Creating AbiClient with app and context...');
+  const client = new AbiClient(app, context);
+  console.log('AbiClient created:', client);
+  console.log('AbiClient methods:', Object.keys(client));
+  
+  return client;
 }

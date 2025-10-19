@@ -7,6 +7,11 @@ import {
 
 // Generated types
 
+export interface FootballScoutingTool {
+  players: Record<string, PlayerProfile>;
+  next_player_id: number;
+}
+
 export interface PlayerProfile {
   id: string;
   name: string;
@@ -138,12 +143,12 @@ export class AbiClient {
   }
 
   /**
-   * init
+   * new
    */
-  public async init(): Promise<void> {
-    const response = await this.app.execute(this.context, 'init', {});
+  public async new(): Promise<FootballScoutingTool> {
+    const response = await this.app.execute(this.context, 'new', {});
     if (response.success) {
-      return response.result as void;
+      return response.result as FootballScoutingTool;
     } else {
       throw new Error(response.error || 'Execution failed');
     }
@@ -174,18 +179,6 @@ export class AbiClient {
   }
 
   /**
-   * get_all_players
-   */
-  public async getAllPlayers(): Promise<PlayerProfile[]> {
-    const response = await this.app.execute(this.context, 'get_all_players', {});
-    if (response.success) {
-      return response.result as PlayerProfile[];
-    } else {
-      throw new Error(response.error || 'Execution failed');
-    }
-  }
-
-  /**
    * update_player
    */
   public async updatePlayer(params: { player_id: string; profile: PlayerProfile }): Promise<void> {
@@ -204,6 +197,18 @@ export class AbiClient {
     const response = await this.app.execute(this.context, 'remove_player', params);
     if (response.success) {
       return response.result as void;
+    } else {
+      throw new Error(response.error || 'Execution failed');
+    }
+  }
+
+  /**
+   * get_all_players
+   */
+  public async getAllPlayers(): Promise<PlayerProfile[]> {
+    const response = await this.app.execute(this.context, 'get_all_players', {});
+    if (response.success) {
+      return response.result as PlayerProfile[];
     } else {
       throw new Error(response.error || 'Execution failed');
     }
